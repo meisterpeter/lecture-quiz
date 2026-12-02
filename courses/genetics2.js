@@ -17,6 +17,7 @@ QUIZ.course('genetics2', ({ r, ffl, table }) => ({
 
   lectures: {
     8: 'Gene identification, gene regulation and genetic screens',
+    11: 'Genetic screens and the Heidelberg screen',
   },
 
   tools: [
@@ -378,6 +379,181 @@ QUIZ.course('genetics2', ({ r, ffl, table }) => ({
              before it is believed.`,
       expfig: { img: 'genetics2/intragenic_multimer_answer.svg',
                 cap: r`Two differently damaged subunits of one gene can form a partially active mixed multimer.` } },
+
+    /* ========== 5. THE HEIDELBERG GENETIC SCREEN — CROSSES, GENOTYPES & PHENOTYPES (Lecture 11) ========== */
+
+    { id: 'G11-H01', lec: 11, diff: 1, topic: 'Heidelberg screen · parental stocks',
+      q: r`The chromosome II Heidelberg screen starts from two stocks reared at 25 °C: homozygous
+           <i>cn bw / cn bw</i> males (<i>cinnabar brown</i> = two recessive eye-pigment mutations on
+           chromosome II) and <i>DTS / CyO</i> females (<i>DTS</i> = dominant lethal at 29 °C;
+           <i>CyO</i> = balancer with dominant curly wings and recessive lethality; both chromosomes carry
+           <i>cn<sup>+</sup> bw<sup>+</sup></i>). What phenotypes are observed in these two P0 stocks at 25 °C?`,
+      fig: { img: 'genetics2/heidelberg_p0_stocks_q.svg' },
+      opts: [r`Males: white eyes, straight wings · Females: red eyes, curly wings`,
+             r`Males: white eyes, curly wings · Females: white eyes, straight wings`,
+             r`Males: red eyes, straight wings · Females: white eyes, curly wings`,
+             r`Males: brown eyes, straight wings · Females: dead even at 25 °C`],
+      exp: r`Combining the two recessive mutations <i>cn</i> and <i>bw</i> in homozygotes blocks both eye-pigment
+             pathways, giving <b>white eyes</b> with normal straight wings. In <i>DTS / CyO</i> females at the
+             permissive temperature (25 °C), <i>DTS</i> is viable, wild-type <i>cn<sup>+</sup> bw<sup>+</sup></i>
+             gives <b>red eyes</b>, and dominant <i>CyO</i> gives <b>curly wings</b>.`,
+      expfig: [{ img: 'genetics2/heidelberg_tools_ans.svg' },
+               { img: 'genetics2/heidelberg_tools_flies.jpg',
+                 cap: r`Lecture 11 · slide 83: curly-winged <i>DTS / CyO</i>, wild-type <i>+ / +</i>, and white-eyed <i>cn bw / cn bw</i>.` }],
+      src: 'Lecture 11 · slide 83 (genetic tools)' },
+
+    { id: 'G11-H02', lec: 11, diff: 1, topic: 'Heidelberg screen · Step 1 (F1 genotypes)',
+      q: r`<b>Step 1 (P0 → F1 genotypes)</b>: EMS-mutagenised <i>cn bw / cn bw</i> males (whose sperm carry a
+           mutated chromosome II written <i>cn bw *</i>) are crossed <i>en masse</i> at 25 °C to
+           <i>DTS / CyO</i> females. What chromosome II genotypes are expected in the <b>F1</b> progeny?`,
+      fig: { img: 'genetics2/heidelberg_p0_q.svg' },
+      opts: [r`1/2 <i>cn bw * / DTS</i> and 1/2 <i>cn bw * / CyO</i>`,
+             r`All <i>cn bw * / cn bw *</i>`,
+             r`1/4 <i>cn bw * / cn bw *</i>, 1/2 <i>cn bw * / CyO</i>, and 1/4 <i>DTS / CyO</i>`,
+             r`1/2 <i>cn bw * / cn bw</i> and 1/2 <i>DTS / CyO</i>`],
+      exp: r`Every sperm from the mutagenised father contributes a <i>cn bw *</i> chromosome, while the
+             <i>DTS / CyO</i> mother contributes <i>DTS</i> or <i>CyO</i> in equal proportions — producing
+             1/2 <i>cn bw * / DTS</i> and 1/2 <i>cn bw * / CyO</i>.`,
+      expfig: { img: 'genetics2/heidelberg_p0_gt_ans.svg',
+                cap: r`Lecture 11 · slide 88: expected F1 genotypes from the P0 cross.` },
+      src: 'Lecture 11 · slide 88 (Step 1: expected F1 genotype)' },
+
+    { id: 'G11-H03', lec: 11, diff: 1, topic: 'Heidelberg screen · Step 1 (F1 phenotypes)',
+      q: r`<b>Step 1 (F1 phenotypes)</b>: The P0 cross produces <i>cn bw * / DTS</i> and <i>cn bw * / CyO</i>
+           F1 progeny at 25 °C, where <b>*</b> is a newly induced recessive mutation (<i>cn bw</i> = recessive
+           white eyes; <i>CyO</i> = dominant curly wings; <i>DTS</i> = dominant lethal at 29 °C). What phenotypes
+           are observed in these two F1 classes at 25 °C?`,
+      fig: { img: 'genetics2/heidelberg_f1_pheno_q.svg' },
+      opts: [r`<i>cn bw * / DTS</i>: red eyes, straight wings (TS) · <i>cn bw * / CyO</i>: red eyes, curly wings (not TS); <b>*</b> shows no phenotype`,
+             r`<i>cn bw * / DTS</i>: white eyes, straight wings · <i>cn bw * / CyO</i>: white eyes, curly wings`,
+             r`<i>cn bw * / DTS</i>: dead at 25 °C · <i>cn bw * / CyO</i>: red eyes, curly wings`,
+             r`Both classes have white eyes and already display the recessive defect of <b>*</b>`],
+      exp: r`Both <i>DTS</i> and <i>CyO</i> carry wild-type <i>cn<sup>+</sup> bw<sup>+</sup></i> and wild-type
+             developmental genes, so both F1 classes have <b>red eyes</b> and mask any new recessive mutation on
+             <b>*</b>. <i>cn bw * / DTS</i> has straight (non-curly) wings and is temperature-sensitive;
+             <i>cn bw * / CyO</i> has curly wings and is not temperature-sensitive.`,
+      expfig: { img: 'genetics2/heidelberg_p0_ans.svg',
+                cap: r`Lecture 11 · slide 88: expected F1 phenotypes at 25 °C.` },
+      src: 'Lecture 11 · slide 88 (Step 1: expected F1 phenotype)' },
+
+    { id: 'G11-H04', lec: 11, diff: 2, topic: 'Heidelberg screen · Step 2a (F2 genotypes)',
+      q: r`<b>Step 2a (F1 → F2 genotypes)</b>: Single F1 sons (<i>cn bw * / DTS</i> <b>or</b>
+           <i>cn bw * / CyO</i>) are crossed individually in 10,000 vials to <i>DTS / CyO</i> females
+           (<i>CyO</i> is homozygous lethal; <i>DTS</i> is lethal only at 29 °C). Before any temperature shift
+           (at 25 °C), which F2 genotypes can be formed across these crosses, and which one is dead?`,
+      fig: { img: 'genetics2/heidelberg_f2_gt_q.svg' },
+      opts: [r`<i>cn bw * / DTS</i>, <i>cn bw * / CyO</i>, <i>DTS / CyO</i>, and <i>DTS / DTS</i> are viable at 25 °C; <i>CyO / CyO</i> is dead`,
+             r`<i>cn bw * / cn bw *</i> and <i>cn bw * / CyO</i> are viable; <i>DTS / CyO</i> is dead at 25 °C`,
+             r`All five combinations including <i>CyO / CyO</i> are viable at 25 °C`,
+             r`Only <i>cn bw * / CyO</i> is formed, because <i>DTS</i> sperm and eggs are inviable`],
+      exp: r`An F1 male of genotype <i>cn bw * / DTS</i> crossed to <i>DTS / CyO</i> produces
+             <i>cn bw * / DTS</i>, <i>cn bw * / CyO</i>, <i>DTS / DTS</i>, and <i>DTS / CyO</i>; an F1 male of
+             genotype <i>cn bw * / CyO</i> crossed to <i>DTS / CyO</i> produces <i>cn bw * / DTS</i>,
+             <i>cn bw * / CyO</i>, <i>DTS / CyO</i>, and <i>CyO / CyO</i>. At 25 °C only <b><i>CyO / CyO</i></b>
+             dies (balancer homozygote lethality), whereas <i>cn bw * / cn bw *</i> cannot form yet because the
+             mother carries no <i>cn bw *</i> chromosome.`,
+      expfig: { img: 'genetics2/heidelberg_f2_gt_ans.svg',
+                cap: r`Lecture 11 · slide 89: expected F2 genotypes and phenotypes before the 29 °C shift.` },
+      src: 'Lecture 11 · slide 89 (Step 2: F2 genotypes)' },
+
+    { id: 'G11-H05', lec: 11, diff: 2, topic: 'Heidelberg screen · Step 2b (F2 after 29 °C)',
+      q: r`<b>Step 2b (F2 after 29 °C selection)</b>: After egg laying, all 10,000 F1 × <i>DTS / CyO</i> vials
+           are shifted to <b>29 °C</b> for 4 days and the F1 parents are removed (<i>DTS</i> = dominant lethal at
+           29 °C; <i>CyO</i> = dominant curly wings, recessive lethal; <i>cn bw</i> = recessive white eyes).
+           What genotype and phenotype are observed among the surviving <b>F2</b> adults in every vial?`,
+      fig: { img: 'genetics2/heidelberg_f2_dts_q.svg' },
+      opts: [r`100 % <i>cn bw * / CyO</i> — all have red eyes and curly wings (brothers and sisters carry the identical <b>*</b>)`,
+             r`1/2 <i>cn bw * / CyO</i> (red eyes, curly wings) and 1/2 <i>cn bw * / DTS</i> (red eyes, straight wings)`,
+             r`1/3 <i>cn bw * / cn bw *</i> (white eyes, straight wings) and 2/3 <i>cn bw * / CyO</i> (red eyes, curly wings)`,
+             r`1/2 <i>cn bw * / CyO</i> and 1/2 <i>DTS / CyO</i> — all have red eyes and curly wings`],
+      exp: r`At 29 °C, dominant <i>DTS</i> kills all three <i>DTS</i>-carrying genotypes (<i>cn bw * / DTS</i>,
+             <i>DTS / CyO</i>, and <i>DTS / DTS</i>), while <i>CyO / CyO</i> is already dead. The sole survivors
+             in every vial are <b><i>cn bw * / CyO</i></b> males and females (red eyes, curly wings), all
+             inheriting the exact same mutated chromosome II from their single F1 father.`,
+      expfig: { img: 'genetics2/heidelberg_f2_dts_ans.svg',
+                cap: r`Lecture 11 · slide 90: only <i>cn bw * / CyO</i> males and females eclose after 29 °C selection.` },
+      src: 'Lecture 11 · slide 90 (Step 2: 29 °C selection)' },
+
+    { id: 'G11-H06', lec: 11, diff: 2, topic: 'Heidelberg screen · Step 3a (viable F3 ratio)',
+      q: r`<b>Step 3a (F2 sibling cross, viable *)</b>: Surviving F2 siblings in a vial
+           (♂ <i>cn bw * / CyO</i> × ♀ <i>cn bw * / CyO</i>, where <i>CyO</i> prevents recombination and
+           <i>CyO / CyO</i> is lethal) interbreed. <b>If * carries NO lethal mutation</b>, what genotypes and
+           phenotypes are observed among the viable <b>F3</b> adults?`,
+      fig: { img: 'genetics2/heidelberg_f3_viable_q.svg' },
+      opts: [r`1/3 <i>cn bw * / cn bw *</i> (white eyes, straight wings) and 2/3 <i>cn bw * / CyO</i> (red eyes, curly wings)`,
+             r`1/4 <i>cn bw * / cn bw *</i> (white eyes, straight wings) and 3/4 <i>cn bw * / CyO</i> (red eyes, curly wings)`,
+             r`1/2 <i>cn bw * / cn bw *</i> (white eyes, curly wings) and 1/2 <i>cn bw * / CyO</i> (red eyes, straight wings)`,
+             r`All <i>cn bw * / cn bw *</i> (white eyes, straight wings)`],
+      exp: r`The cross <i>cn bw * / CyO</i> × <i>cn bw * / CyO</i> gives zygotes in a 1 : 2 : 1 ratio: 1/4
+             <i>cn bw * / cn bw *</i>, 2/4 <i>cn bw * / CyO</i>, and 1/4 <i>CyO / CyO</i> (dead). Among the
+             three surviving quarters, <b>1/3</b> are homozygous <i>cn bw * / cn bw *</i> (<b>white eyes,
+             straight wings</b>) and <b>2/3</b> are heterozygous <i>cn bw * / CyO</i> (<b>red eyes, curly
+             wings</b>).`,
+      expfig: { img: 'genetics2/heidelberg_f3_viable_ans.svg',
+                cap: r`Lecture 11 · slide 91: expected viable F3 genotypes and phenotypes when * is not lethal.` },
+      src: 'Lecture 11 · slide 91 (Step 3: F2 sibling cross)' },
+
+    { id: 'G11-H07', lec: 11, diff: 2, topic: 'Heidelberg screen · Step 3b (lethal F3 phenotypes)',
+      q: r`<b>Step 3b (F3 screen when * is an embryonic patterning lethal)</b>: In a vial where
+           ♂ <i>cn bw * / CyO</i> × ♀ <i>cn bw * / CyO</i> carries a recessive <b>embryonic-lethal patterning</b>
+           mutation on <b>*</b>, what phenotypes are observed in the <b>F3 adults</b> (primary screen) and in
+           the <b>F3 eggs</b> (secondary &amp; tertiary screens)?`,
+      fig: { img: 'genetics2/heidelberg_f3_lethal_q.svg' },
+      opts: [r`Adults: 100 % red-eyed, curly-winged (<i>cn bw * / CyO</i>) with <b>no white-eyed flies</b> · Eggs: unhatched dead <i>cn bw * / cn bw *</i> embryos showing abnormal larval cuticle denticle belts`,
+             r`Adults: 100 % white-eyed, straight-winged (<i>cn bw * / cn bw *</i>) · Eggs: all hatch into normal larvae`,
+             r`Adults: zero adult flies survive in the vial · Eggs: 100 % arrest before fertilisation`,
+             r`Adults: 1/3 white-eyed, curly-winged and 2/3 red-eyed, straight-winged · Eggs: normal denticle belts`],
+      exp: r`When <b>*</b> is a recessive embryonic lethal, the 1/4 <i>cn bw * / cn bw *</i> zygotes die as
+             unhatched embryos alongside the 1/4 <i>CyO / CyO</i> zygotes. In the vial, <b>white-eyed adults are
+             completely absent</b> and 100 % of surviving adults are red-eyed, curly-winged
+             <i>cn bw * / CyO</i> carriers (which preserve the lethal line!). Clearing the dead F3 eggs reveals
+             specific larval <b>cuticle denticle-belt</b> defects (gap, pair-rule, or segment-polarity).`,
+      expfig: [{ img: 'genetics2/heidelberg_f3_primary_ans.svg' },
+               { img: 'genetics2/heidelberg_cuticles.jpg',
+                 cap: r`Lecture 11 · slide 92: larval cuticle preparations of wild-type vs gap (<i>Kr</i>), pair-rule (<i>odd</i>, <i>eve</i>, <i>run</i>) and segment-polarity (<i>wg</i>, <i>hh</i>, <i>arm</i>, <i>en</i>) F3 embryos.` }],
+      src: 'Lecture 11 · slides 91–92 (primary, secondary & tertiary screens)' },
+
+    { id: 'G11-H08', lec: 11, diff: 2, topic: 'Heidelberg screen · Step 4 (complementation cross)',
+      q: r`<b>Step 4 (Complementation cross)</b>: Two recessive embryonic-lethal stocks from the chromosome II
+           screen, <i>cn bw m<sub>1</sub> / CyO</i> and <i>cn bw m<sub>2</sub> / CyO</i> (both red-eyed,
+           curly-winged), are crossed together. What adult phenotypes are observed in the progeny if
+           <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i> affect <b>two different genes</b> vs the <b>same gene</b>?`,
+      fig: { img: 'genetics2/heidelberg_comp_q.svg' },
+      opts: [r`Different genes: 1/3 white-eyed straight-winged (<i>cn bw m<sub>1</sub> / cn bw m<sub>2</sub></i>) + 2/3 red-eyed curly-winged · Same gene: 100 % red-eyed curly-winged (no white-eyed flies)`,
+             r`Different genes: 100 % red-eyed curly-winged · Same gene: 1/3 white-eyed straight-winged + 2/3 red-eyed curly-winged`,
+             r`Different genes: 100 % white-eyed straight-winged · Same gene: zero surviving adults`,
+             r`Different genes: 1/4 white-eyed curly-winged + 3/4 red-eyed straight-winged · Same gene: 100 % white-eyed`],
+      exp: r`The cross produces 1/4 <i>cn bw m<sub>1</sub> / cn bw m<sub>2</sub></i>, 1/4
+             <i>cn bw m<sub>1</sub> / CyO</i>, 1/4 <i>cn bw m<sub>2</sub> / CyO</i>, and 1/4 <i>CyO / CyO</i>
+             (dead). If <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i> lie in <b>different genes</b>, they
+             complement and the <i>cn bw m<sub>1</sub> / cn bw m<sub>2</sub></i> trans-heterozygote survives as
+             <b>1/3 white-eyed, straight-winged</b> adults; if they hit the <b>same gene</b>, it dies as an
+             embryo and <b>only red-eyed, curly-winged</b> flies eclose. Across 580 patterning mutants, these
+             crosses defined 139 complementation groups (genes).`,
+      expfig: [{ img: 'genetics2/heidelberg_comp_ans.svg' },
+               { img: 'genetics2/heidelberg_saturation.jpg',
+                 cap: r`580 embryonic patterning mutants collapsed into 139 complementation groups (~4 alleles/gene, near saturation).` }],
+      src: 'Lecture 11 · slide 91 (complementation groups)' },
+
+    { id: 'G11-H09', lec: 11, diff: 3, topic: 'Heidelberg screen · maternal-effect cross (F3 vs F4)',
+      q: r`Suppose <b>*</b> is a recessive <b>maternal-effect</b> lethal mutation <i>m</i> (such as
+           <i>bicoid</i>). In Cross 1, F2 siblings ♀ <i>cn bw m / CyO</i> × ♂ <i>cn bw m / CyO</i> mate; in
+           Cross 2, the resulting white-eyed F3 daughters (<i>cn bw m / cn bw m</i>) are mated to wild-type
+           (<i>+ / +</i>) males. What phenotypes are observed in the <b>F3 adults</b> and in the <b>F4 embryos</b>?`,
+      fig: { img: 'genetics2/heidelberg_maternal_q.svg' },
+      opts: [r`F3 adults: viable 1/3 white-eyed straight-winged + 2/3 red-eyed curly-winged · F4 embryos: 100 % die with anterior–posterior polarity defects (despite being <i>m / +</i>)`,
+             r`F3 adults: 100 % red-eyed curly-winged (no white-eyed flies) · F4 embryos: none can be obtained`,
+             r`F3 adults: viable 1/3 white-eyed + 2/3 red-eyed curly · F4 embryos: 100 % develop into normal adults because zygotes are <i>m / +</i>`,
+             r`F3 adults: viable 1/3 white-eyed + 2/3 red-eyed curly · F4 embryos: 50 % mutant and 50 % wild-type`],
+      exp: r`An embryo's maternal-effect phenotype is governed by the <b>mother's genotype</b> during oogenesis.
+             In Cross 1, the F2 mother (<i>cn bw m / CyO</i>) carries <i>m<sup>+</sup></i> on <i>CyO</i> and
+             loads wild-type product into all her eggs, so <i>cn bw m / cn bw m</i> F3 flies hatch and eclose as
+             normal <b>white-eyed adults</b> (missed by the F3 screen!). In Cross 2, those homozygous
+             <i>m / m</i> F3 mothers cannot deposit wild-type product into any oocyte, so <b>100 % of their F4
+             embryos</b> show the maternal polarity defect even when fertilised by <i>+ / +</i> sperm.`,
+      expfig: { img: 'genetics2/heidelberg_maternal_vs_zygotic.jpg',
+                cap: r`Maternal vs zygotic crosses (Wieschaus &amp; Nüsslein-Volhard, 2016): <i>m / m</i> mothers × <i>+ / +</i> fathers yield 100 % mutant <i>m / +</i> embryos, whereas <i>z / +</i> × <i>z / +</i> yields 1/4 mutant <i>z / z</i> embryos directly in F3.` },
+      src: 'Heidelberg screen · maternal vs zygotic crosses' },
 
   ]
 }));

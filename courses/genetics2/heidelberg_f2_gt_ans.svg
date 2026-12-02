@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 215" role="img" aria-label="Five F2 zygotic genotypes at 25 C with CyO/CyO dead">
+<rect width="540" height="215" rx="10" fill="#ffffff"/>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #18242b; font-size: 12.5px; }
+  .title { font-size: 14.5px; font-weight: 700; }
+  .sub { font-size: 11.8px; fill: #526270; }
+  .lbl { font-size: 12.8px; font-weight: 700; }
+  .gt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.8px; font-weight: 700; }
+  .it { font-style: italic; }
+  .mut { font-size: 12.5px; fill: #c0392b; font-weight: 700; }
+  .wt { font-size: 12.5px; fill: #17874f; font-weight: 700; }
+  .acc { font-size: 12.5px; fill: #0b6e99; font-weight: 700; }
+  .warn { font-size: 12.5px; fill: #a8680b; font-weight: 700; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#425466"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0b6e99"/>
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#c0392b"/>
+  </marker>
+</defs>
+
+  <text x="270" y="24" text-anchor="middle" class="title">Expected F2 genotypes &amp; phenotypes at 25 °C (Lecture 11 · slide 89)</text>
+
+  <rect x="14" y="42" width="96" height="122" rx="8" fill="#fff9ef" stroke="#d49b35" stroke-width="1.5"/>
+  <text x="62" y="68" text-anchor="middle" class="gt">cn bw *</text>
+  <line x1="26" y1="75" x2="98" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="62" y="92" text-anchor="middle" class="gt" fill="#a8680b">DTS</text>
+  <text x="62" y="118" text-anchor="middle" class="warn">TS</text>
+  <text x="62" y="138" text-anchor="middle" class="sub">Straight wings</text>
+  <text x="62" y="155" text-anchor="middle" class="wt">Viable @ 25 °C</text>
+
+  <rect x="118" y="42" width="96" height="122" rx="8" fill="#eef6fa" stroke="#0b6e99" stroke-width="1.5"/>
+  <text x="166" y="68" text-anchor="middle" class="gt">cn bw *</text>
+  <line x1="130" y1="75" x2="202" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="166" y="92" text-anchor="middle" class="gt" fill="#0b6e99">CyO</text>
+  <text x="166" y="118" text-anchor="middle" class="acc">Not TS</text>
+  <text x="166" y="138" text-anchor="middle" class="sub">Curly wings</text>
+  <text x="166" y="155" text-anchor="middle" class="wt">Viable @ 25 °C</text>
+
+  <rect x="222" y="42" width="96" height="122" rx="8" fill="#fff9ef" stroke="#d49b35" stroke-width="1.5"/>
+  <text x="270" y="68" text-anchor="middle" class="gt" fill="#a8680b">DTS</text>
+  <line x1="234" y1="75" x2="306" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="270" y="92" text-anchor="middle" class="gt" fill="#0b6e99">CyO</text>
+  <text x="270" y="118" text-anchor="middle" class="warn">TS</text>
+  <text x="270" y="138" text-anchor="middle" class="sub">Curly wings</text>
+  <text x="270" y="155" text-anchor="middle" class="wt">Viable @ 25 °C</text>
+
+  <rect x="326" y="42" width="96" height="122" rx="8" fill="#fff9ef" stroke="#d49b35" stroke-width="1.5"/>
+  <text x="374" y="68" text-anchor="middle" class="gt" fill="#a8680b">DTS</text>
+  <line x1="338" y1="75" x2="410" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="374" y="92" text-anchor="middle" class="gt" fill="#a8680b">DTS</text>
+  <text x="374" y="118" text-anchor="middle" class="warn">TS</text>
+  <text x="374" y="138" text-anchor="middle" class="sub">Straight wings</text>
+  <text x="374" y="155" text-anchor="middle" class="wt">Viable @ 25 °C</text>
+
+  <rect x="430" y="42" width="96" height="122" rx="8" fill="#fff8f7" stroke="#c0392b" stroke-width="1.8"/>
+  <text x="478" y="68" text-anchor="middle" class="gt" fill="#0b6e99">CyO</text>
+  <line x1="442" y1="75" x2="514" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="478" y="92" text-anchor="middle" class="gt" fill="#0b6e99">CyO</text>
+  <text x="478" y="120" text-anchor="middle" class="sub">Balancer hom.</text>
+  <text x="478" y="148" text-anchor="middle" class="mut">DEAD</text>
+  <line x1="436" y1="102" x2="520" y2="52" stroke="#c0392b" stroke-width="2.6"/>
+
+  <text x="270" y="192" text-anchor="middle" class="sub">(DTS / DTS arises when the F1 father is cn bw * / DTS; CyO / CyO arises when he is cn bw * / CyO)</text>
+
+</svg>

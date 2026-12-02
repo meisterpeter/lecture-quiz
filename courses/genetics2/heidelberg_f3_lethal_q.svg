@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 230" role="img" aria-label="Step 3b F2 sibling cross when * is an embryonic patterning lethal">
+<rect width="540" height="230" rx="10" fill="#ffffff"/>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #18242b; font-size: 12.5px; }
+  .title { font-size: 14.5px; font-weight: 700; }
+  .sub { font-size: 11.8px; fill: #526270; }
+  .lbl { font-size: 12.8px; font-weight: 700; }
+  .gt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.8px; font-weight: 700; }
+  .it { font-style: italic; }
+  .mut { font-size: 12.5px; fill: #c0392b; font-weight: 700; }
+  .wt { font-size: 12.5px; fill: #17874f; font-weight: 700; }
+  .acc { font-size: 12.5px; fill: #0b6e99; font-weight: 700; }
+  .warn { font-size: 12.5px; fill: #a8680b; font-weight: 700; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#425466"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0b6e99"/>
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#c0392b"/>
+  </marker>
+</defs>
+
+  <text x="270" y="24" text-anchor="middle" class="title">Step 3b (F3 screen): * carries a recessive embryonic-lethal mutation</text>
+
+  <rect x="24" y="42" width="204" height="82" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="126" y="62" text-anchor="middle" class="lbl">F2 brother (♂)</text>
+  <rect x="44" y="72" width="164" height="22" rx="11" fill="#ffffff" stroke="#c0392b"/>
+  <text x="126" y="87" text-anchor="middle" class="gt" fill="#c0392b">cn bw * / CyO</text>
+  <text x="126" y="111" text-anchor="middle" class="sub">* = embryonic lethal</text>
+
+  <text x="270" y="88" text-anchor="middle" font-size="22" font-weight="700" fill="#526270">×</text>
+
+  <rect x="312" y="42" width="204" height="82" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="414" y="62" text-anchor="middle" class="lbl">F2 sister (♀, same *)</text>
+  <rect x="332" y="72" width="164" height="22" rx="11" fill="#ffffff" stroke="#c0392b"/>
+  <text x="414" y="87" text-anchor="middle" class="gt" fill="#c0392b">cn bw * / CyO</text>
+  <text x="414" y="111" text-anchor="middle" class="sub">* = embryonic lethal</text>
+
+  <line x1="270" y1="128" x2="270" y2="150" stroke="#c0392b" stroke-width="2.2" marker-end="url(#arrRed)"/>
+
+  <rect x="20" y="154" width="240" height="62" rx="10" fill="#eef6fa" stroke="#0b6e99" stroke-dasharray="5 3" stroke-width="1.5"/>
+  <text x="140" y="176" text-anchor="middle" class="acc">Primary screen (F3 adults):</text>
+  <text x="140" y="198" text-anchor="middle" class="lbl">What adult flies are seen?</text>
+
+  <rect x="280" y="154" width="240" height="62" rx="10" fill="#fff8f7" stroke="#c0392b" stroke-dasharray="5 3" stroke-width="1.5"/>
+  <text x="400" y="176" text-anchor="middle" class="mut">Secondary &amp; tertiary (F3 eggs):</text>
+  <text x="400" y="198" text-anchor="middle" class="lbl">What embryo phenotype?</text>
+
+</svg>

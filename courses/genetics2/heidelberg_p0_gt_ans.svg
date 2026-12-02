@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 200" role="img" aria-label="Gamete grid for P0 cross yielding 1/2 cn bw * / DTS and 1/2 cn bw * / CyO">
+<rect width="540" height="200" rx="10" fill="#ffffff"/>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #18242b; font-size: 12.5px; }
+  .title { font-size: 14.5px; font-weight: 700; }
+  .sub { font-size: 11.8px; fill: #526270; }
+  .lbl { font-size: 12.8px; font-weight: 700; }
+  .gt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.8px; font-weight: 700; }
+  .it { font-style: italic; }
+  .mut { font-size: 12.5px; fill: #c0392b; font-weight: 700; }
+  .wt { font-size: 12.5px; fill: #17874f; font-weight: 700; }
+  .acc { font-size: 12.5px; fill: #0b6e99; font-weight: 700; }
+  .warn { font-size: 12.5px; fill: #a8680b; font-weight: 700; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#425466"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0b6e99"/>
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#c0392b"/>
+  </marker>
+</defs>
+
+  <text x="270" y="24" text-anchor="middle" class="title">P0 gametes → Expected F1 genotypes (1 : 1)</text>
+
+  <rect x="34" y="76" width="142" height="96" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.4"/>
+  <text x="105" y="106" text-anchor="middle" class="sub">All P0 ♂ sperm:</text>
+  <text x="105" y="132" text-anchor="middle" class="gt" fill="#c0392b">cn  bw  *</text>
+
+  <rect x="192" y="42" width="154" height="28" rx="6" fill="#faeccf" stroke="#a8680b"/>
+  <text x="269" y="60" text-anchor="middle" class="gt" fill="#a8680b">1/2 ♀ egg:  DTS</text>
+
+  <rect x="360" y="42" width="154" height="28" rx="6" fill="#dceef8" stroke="#0b6e99"/>
+  <text x="437" y="60" text-anchor="middle" class="gt" fill="#0b6e99">1/2 ♀ egg:  CyO</text>
+
+  <rect x="192" y="76" width="154" height="96" rx="8" fill="#fff9ef" stroke="#d49b35" stroke-width="1.6"/>
+  <text x="269" y="102" text-anchor="middle" class="warn">1/2 of F1</text>
+  <text x="269" y="128" text-anchor="middle" class="gt">cn bw * / DTS</text>
+  <text x="269" y="152" text-anchor="middle" class="sub">(viable @ 25 °C)</text>
+
+  <rect x="360" y="76" width="154" height="96" rx="8" fill="#eef6fa" stroke="#0b6e99" stroke-width="1.6"/>
+  <text x="437" y="102" text-anchor="middle" class="acc">1/2 of F1</text>
+  <text x="437" y="128" text-anchor="middle" class="gt">cn bw * / CyO</text>
+  <text x="437" y="152" text-anchor="middle" class="sub">(viable @ 25 °C)</text>
+
+</svg>

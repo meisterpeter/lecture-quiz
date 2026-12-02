@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 220" role="img" aria-label="Parental chromosome II stocks at 25 C">
+<rect width="540" height="220" rx="10" fill="#ffffff"/>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #18242b; font-size: 12.5px; }
+  .title { font-size: 14.5px; font-weight: 700; }
+  .sub { font-size: 11.8px; fill: #526270; }
+  .lbl { font-size: 12.8px; font-weight: 700; }
+  .gt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.8px; font-weight: 700; }
+  .it { font-style: italic; }
+  .mut { font-size: 12.5px; fill: #c0392b; font-weight: 700; }
+  .wt { font-size: 12.5px; fill: #17874f; font-weight: 700; }
+  .acc { font-size: 12.5px; fill: #0b6e99; font-weight: 700; }
+  .warn { font-size: 12.5px; fill: #a8680b; font-weight: 700; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#425466"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0b6e99"/>
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#c0392b"/>
+  </marker>
+</defs>
+
+  <text x="270" y="24" text-anchor="middle" class="title">Parental P0 stocks on Chromosome II (reared at 25 °C)</text>
+
+  <rect x="22" y="44" width="232" height="158" rx="10" fill="#f7f8fa" stroke="#8a99a8" stroke-width="1.5"/>
+  <text x="138" y="66" text-anchor="middle" class="lbl">P0 males (♂)</text>
+  <rect x="52" y="82" width="172" height="22" rx="11" fill="#ffffff" stroke="#526270" stroke-width="1.4"/>
+  <text x="138" y="97" text-anchor="middle" class="gt">cn  bw</text>
+  <rect x="52" y="112" width="172" height="22" rx="11" fill="#ffffff" stroke="#526270" stroke-width="1.4"/>
+  <text x="138" y="127" text-anchor="middle" class="gt">cn  bw</text>
+  <rect x="44" y="148" width="188" height="40" rx="8" fill="#eef6fa" stroke="#0b6e99" stroke-dasharray="5 3" stroke-width="1.4"/>
+  <text x="138" y="172" text-anchor="middle" class="acc">Eyes &amp; wings @ 25 °C?</text>
+
+  <rect x="286" y="44" width="232" height="158" rx="10" fill="#faf7f4" stroke="#cbb8a5" stroke-width="1.5"/>
+  <text x="402" y="66" text-anchor="middle" class="lbl">P0 females (♀)</text>
+  <rect x="316" y="82" width="172" height="22" rx="11" fill="#faeccf" stroke="#a8680b" stroke-width="1.4"/>
+  <text x="402" y="97" text-anchor="middle" class="gt" fill="#a8680b">DTS</text>
+  <rect x="316" y="112" width="172" height="22" rx="11" fill="#dceef8" stroke="#0b6e99" stroke-width="1.4"/>
+  <text x="402" y="127" text-anchor="middle" class="gt" fill="#0b6e99">CyO</text>
+  <rect x="308" y="148" width="188" height="40" rx="8" fill="#eef6fa" stroke="#0b6e99" stroke-dasharray="5 3" stroke-width="1.4"/>
+  <text x="402" y="172" text-anchor="middle" class="acc">Eyes &amp; wings @ 25 °C?</text>
+
+</svg>

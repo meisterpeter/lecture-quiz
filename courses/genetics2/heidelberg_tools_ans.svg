@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 235" role="img" aria-label="Three genetic tools of the Heidelberg screen">
+<rect width="540" height="235" rx="10" fill="#ffffff"/>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #18242b; font-size: 12.5px; }
+  .title { font-size: 14.5px; font-weight: 700; }
+  .sub { font-size: 11.8px; fill: #526270; }
+  .lbl { font-size: 12.8px; font-weight: 700; }
+  .gt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.8px; font-weight: 700; }
+  .it { font-style: italic; }
+  .mut { font-size: 12.5px; fill: #c0392b; font-weight: 700; }
+  .wt { font-size: 12.5px; fill: #17874f; font-weight: 700; }
+  .acc { font-size: 12.5px; fill: #0b6e99; font-weight: 700; }
+  .warn { font-size: 12.5px; fill: #a8680b; font-weight: 700; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#425466"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0b6e99"/>
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#c0392b"/>
+  </marker>
+</defs>
+
+  <text x="270" y="24" text-anchor="middle" class="title">Chromosome II markers &amp; balancers in the Heidelberg screen</text>
+
+  <rect x="16" y="42" width="164" height="176" rx="10" fill="#eef6fa" stroke="#0b6e99" stroke-width="1.5"/>
+  <text x="98" y="63" text-anchor="middle" class="acc">CyO balancer</text>
+  <rect x="30" y="74" width="136" height="20" rx="10" fill="#dceef8" stroke="#0b6e99"/>
+  <text x="98" y="88" text-anchor="middle" class="gt" fill="#0b6e99">CyO (cn⁺ bw⁺)</text>
+  <text x="28" y="114" class="sub">• <tspan font-weight="700" fill="#18242b">Curly wings</tspan> (dom.)</text>
+  <text x="28" y="136" class="sub">• <tspan font-weight="700" fill="#c0392b">CyO/CyO lethal</tspan></text>
+  <text x="28" y="158" class="sub">• <tspan font-weight="700" fill="#18242b">No recombination</tspan></text>
+  <text x="28" y="176" class="sub">  (multiple inversions)</text>
+
+  <rect x="188" y="42" width="164" height="176" rx="10" fill="#fff9ef" stroke="#d49b35" stroke-width="1.5"/>
+  <text x="270" y="63" text-anchor="middle" class="warn">DTS chromosome</text>
+  <rect x="202" y="74" width="136" height="20" rx="10" fill="#faeccf" stroke="#a8680b"/>
+  <text x="270" y="88" text-anchor="middle" class="gt" fill="#a8680b">DTS (cn⁺ bw⁺)</text>
+  <text x="200" y="114" class="sub">• <tspan font-weight="700" fill="#18242b">Straight wings</tspan></text>
+  <text x="200" y="136" class="sub">• Viable at <tspan font-weight="700" fill="#17874f">25 °C</tspan></text>
+  <text x="200" y="158" class="sub">• <tspan font-weight="700" fill="#c0392b">Dominant lethal</tspan></text>
+  <text x="200" y="176" class="sub">  <tspan font-weight="700" fill="#c0392b">at 29 °C</tspan></text>
+
+  <rect x="360" y="42" width="164" height="176" rx="10" fill="#f7f8fa" stroke="#8a99a8" stroke-width="1.5"/>
+  <text x="442" y="63" text-anchor="middle" class="lbl">cn bw target</text>
+  <rect x="374" y="74" width="136" height="20" rx="10" fill="#ffffff" stroke="#526270" stroke-width="1.4"/>
+  <text x="442" y="88" text-anchor="middle" class="gt">cn  bw</text>
+  <text x="372" y="114" class="sub">• <tspan font-weight="700" fill="#18242b">Straight wings</tspan></text>
+  <text x="372" y="136" class="sub">• <tspan font-weight="700" fill="#18242b">cn bw / cn bw</tspan>:</text>
+  <text x="372" y="154" class="sub">  <tspan font-weight="700" fill="#0b6e99">white eyes</tspan> (rec.)</text>
+  <text x="372" y="176" class="sub">• Over CyO or DTS:</text>
+  <text x="372" y="194" class="sub">  <tspan font-weight="700" fill="#c0392b">red eyes</tspan></text>
+
+</svg>

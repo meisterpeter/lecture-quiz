@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 235" role="img" aria-label="Elimination of DTS and CyO/CyO genotypes at 29 C">
+<rect width="540" height="235" rx="10" fill="#ffffff"/>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #18242b; font-size: 12.5px; }
+  .title { font-size: 14.5px; font-weight: 700; }
+  .sub { font-size: 11.8px; fill: #526270; }
+  .lbl { font-size: 12.8px; font-weight: 700; }
+  .gt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.8px; font-weight: 700; }
+  .it { font-style: italic; }
+  .mut { font-size: 12.5px; fill: #c0392b; font-weight: 700; }
+  .wt { font-size: 12.5px; fill: #17874f; font-weight: 700; }
+  .acc { font-size: 12.5px; fill: #0b6e99; font-weight: 700; }
+  .warn { font-size: 12.5px; fill: #a8680b; font-weight: 700; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#425466"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0b6e99"/>
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#c0392b"/>
+  </marker>
+</defs>
+
+  <text x="270" y="24" text-anchor="middle" class="title">F2 survivors at 29 °C: 100%  cn bw * / CyO  (red eyes, curly wings)</text>
+
+  <rect x="14" y="42" width="96" height="122" rx="8" fill="#fff8f7" stroke="#d9a39e"/>
+  <text x="62" y="68" text-anchor="middle" class="gt">cn bw *</text>
+  <line x1="26" y1="75" x2="98" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="62" y="92" text-anchor="middle" class="gt" fill="#a8680b">DTS</text>
+  <text x="62" y="118" text-anchor="middle" class="sub">TS (straight)</text>
+  <text x="62" y="148" text-anchor="middle" class="mut">Dies @ 29 °C</text>
+  <line x1="20" y1="102" x2="104" y2="52" stroke="#c0392b" stroke-width="2.6"/>
+
+  <rect x="118" y="42" width="96" height="122" rx="8" fill="#f2fbf6" stroke="#17874f" stroke-width="2.2"/>
+  <text x="166" y="68" text-anchor="middle" class="gt" fill="#c0392b">cn bw *</text>
+  <line x1="130" y1="75" x2="202" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="166" y="92" text-anchor="middle" class="gt" fill="#0b6e99">CyO</text>
+  <text x="166" y="118" text-anchor="middle" class="sub">Curly, red eyes</text>
+  <text x="166" y="148" text-anchor="middle" class="wt">SURVIVES ✓</text>
+
+  <rect x="222" y="42" width="96" height="122" rx="8" fill="#fff8f7" stroke="#d9a39e"/>
+  <text x="270" y="68" text-anchor="middle" class="gt" fill="#a8680b">DTS</text>
+  <line x1="234" y1="75" x2="306" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="270" y="92" text-anchor="middle" class="gt" fill="#0b6e99">CyO</text>
+  <text x="270" y="118" text-anchor="middle" class="sub">TS (curly)</text>
+  <text x="270" y="148" text-anchor="middle" class="mut">Dies @ 29 °C</text>
+  <line x1="228" y1="102" x2="312" y2="52" stroke="#c0392b" stroke-width="2.6"/>
+
+  <rect x="326" y="42" width="96" height="122" rx="8" fill="#fff8f7" stroke="#d9a39e"/>
+  <text x="374" y="68" text-anchor="middle" class="gt" fill="#a8680b">DTS</text>
+  <line x1="338" y1="75" x2="410" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="374" y="92" text-anchor="middle" class="gt" fill="#a8680b">DTS</text>
+  <text x="374" y="118" text-anchor="middle" class="sub">TS (straight)</text>
+  <text x="374" y="148" text-anchor="middle" class="mut">Dies @ 29 °C</text>
+  <line x1="332" y1="102" x2="416" y2="52" stroke="#c0392b" stroke-width="2.6"/>
+
+  <rect x="430" y="42" width="96" height="122" rx="8" fill="#fff8f7" stroke="#d9a39e"/>
+  <text x="478" y="68" text-anchor="middle" class="gt" fill="#0b6e99">CyO</text>
+  <line x1="442" y1="75" x2="514" y2="75" stroke="#18242b" stroke-width="1.4"/>
+  <text x="478" y="92" text-anchor="middle" class="gt" fill="#0b6e99">CyO</text>
+  <text x="478" y="118" text-anchor="middle" class="sub">Balancer hom.</text>
+  <text x="478" y="148" text-anchor="middle" class="mut">Dead (lethal)</text>
+  <line x1="436" y1="102" x2="520" y2="52" stroke="#c0392b" stroke-width="2.6"/>
+
+  <rect x="24" y="176" width="492" height="46" rx="8" fill="#eaf6ef" stroke="#17874f" stroke-width="1.4"/>
+  <text x="270" y="196" text-anchor="middle" class="wt">Surviving F2 ♂ and ♀ are all  cn bw * / CyO  (carrying identical *)</text>
+  <text x="270" y="213" text-anchor="middle" class="sub">Siblings can now interbreed directly in the vial to homozygose *!</text>
+
+</svg>

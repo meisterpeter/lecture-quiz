@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 230" role="img" aria-label="Maternal-effect mutation across F2 to F3 and F3 to F4 crosses">
+<rect width="540" height="230" rx="10" fill="#ffffff"/>
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #18242b; font-size: 12.5px; }
+  .title { font-size: 14.5px; font-weight: 700; }
+  .sub { font-size: 11.8px; fill: #526270; }
+  .lbl { font-size: 12.8px; font-weight: 700; }
+  .gt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.8px; font-weight: 700; }
+  .it { font-style: italic; }
+  .mut { font-size: 12.5px; fill: #c0392b; font-weight: 700; }
+  .wt { font-size: 12.5px; fill: #17874f; font-weight: 700; }
+  .acc { font-size: 12.5px; fill: #0b6e99; font-weight: 700; }
+  .warn { font-size: 12.5px; fill: #a8680b; font-weight: 700; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#425466"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0b6e99"/>
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#c0392b"/>
+  </marker>
+</defs>
+
+  <text x="270" y="24" text-anchor="middle" class="title">Recessive maternal-effect lethal (m, e.g. bicoid) in F3 vs F4 crosses</text>
+
+  <rect x="18" y="42" width="234" height="172" rx="10" fill="#eef6fa" stroke="#0b6e99" stroke-width="1.5"/>
+  <text x="135" y="63" text-anchor="middle" class="lbl">Cross 1: F2 sibling cross</text>
+  <rect x="34" y="76" width="202" height="22" rx="10" fill="#ffffff" stroke="#0b6e99"/>
+  <text x="135" y="91" text-anchor="middle" class="gt">♀ cn bw m / CyO(m⁺)</text>
+  <text x="135" y="109" text-anchor="middle" class="sub">×   <tspan class="gt">♂ cn bw m / CyO(m⁺)</tspan></text>
+  <line x1="135" y1="117" x2="135" y2="140" stroke="#0b6e99" stroke-width="2" marker-end="url(#arrBlue)"/>
+  <rect x="34" y="146" width="202" height="54" rx="8" fill="#ffffff" stroke="#0b6e99" stroke-dasharray="5 3" stroke-width="1.4"/>
+  <text x="135" y="168" text-anchor="middle" class="acc">Observed F3 adults?</text>
+  <text x="135" y="187" text-anchor="middle" class="sub">(Are white-eyed m/m flies alive?)</text>
+
+  <line x1="256" y1="128" x2="282" y2="128" stroke="#425466" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="288" y="42" width="234" height="172" rx="10" fill="#fff8f7" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="405" y="63" text-anchor="middle" class="lbl">Cross 2: F3 white-eyed ♀ × WT ♂</text>
+  <rect x="304" y="76" width="202" height="22" rx="10" fill="#ffffff" stroke="#c0392b"/>
+  <text x="405" y="91" text-anchor="middle" class="gt" fill="#c0392b">♀ cn bw m / cn bw m</text>
+  <text x="405" y="109" text-anchor="middle" class="sub">×   <tspan class="gt" fill="#17874f">♂  + / +  (wild-type)</tspan></text>
+  <line x1="405" y1="117" x2="405" y2="140" stroke="#c0392b" stroke-width="2" marker-end="url(#arrRed)"/>
+  <rect x="304" y="146" width="202" height="54" rx="8" fill="#ffffff" stroke="#c0392b" stroke-dasharray="5 3" stroke-width="1.4"/>
+  <text x="405" y="168" text-anchor="middle" class="mut">Observed F4 embryos?</text>
+  <text x="405" y="187" text-anchor="middle" class="sub">(All zygotes are m / +)</text>
+
+</svg>
