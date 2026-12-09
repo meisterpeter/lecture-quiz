@@ -22,7 +22,6 @@ QUIZ.course('genetics2', ({ r, ffl, table }) => ({
 
   tools: [
     { title: 'Complementation: one gene or two?', desc: 'Interactive crosses in yeast (ade & cdc), C. elegans vulva and Drosophila', href: 'complementation/' },
-    { title: 'CRISPR design: tag vhp-1 with GFP', desc: 'Interactive HDR knock-in design exercise', href: 'crispr/' },
   ],
 
   questions: [

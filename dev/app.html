@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Systems Biology Quiz</title>
-<meta name="description" content="Exam-style multiple-choice questions for the Systems Biology lecture: self-test or live in the lecture.">
+<title>Lectures</title>
+<meta name="description" content="Exam-style multiple-choice questions and interactive exercises for lectures: self-test or live in the lecture.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6e99'/%3E%3Cpath d='M8 44 C20 44 20 18 32 18 S44 44 56 44' fill='none' stroke='white' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
 <style>
@@ -329,7 +329,7 @@ select{padding:8px 10px;border-radius:8px;border:1px solid var(--line);backgroun
    SETTINGS  (edit here)
    ==================================================================== */
 const BUILD        = '__BUILD__';                // version stamp (shown at the bottom of the pages)
-const TITLE        = 'Lecture quizzes';          // site title (course picker); each course has its own title
+const TITLE        = 'Lectures';                 // site title (course picker); each course has its own title
 const COURSE_DIR   = 'courses/';                 // where courses.js and the course files live
 // LIVE MODE TRANSPORT: messages travel through free public MQTT brokers (MQTT over secure WebSocket, no account needed).
 // The presenter page connects to ALL brokers in the list; each student uses the first one that works.
@@ -804,7 +804,6 @@ function viewHome(){
 
 function viewCourses(){
   const EXTRA_LINKS = '<a class="chip" style="flex:1 1 300px;text-decoration:none;color:inherit" href="complementation/"><b>Complementation Lab</b><span>Interactive crosses in yeast, flies &amp; C. elegans</span></a>'+
-    '<a class="chip" style="flex:1 1 300px;text-decoration:none;color:inherit" href="crispr/"><b>CRISPR Design</b><span>Interactive GFP knock-in design</span></a>'+
     '<a class="chip" style="flex:1 1 300px;text-decoration:none;color:inherit" href="microscopy/"><b>Fluorescence Microscopy</b><span>Interactive light path simulator</span></a>';
   const act = activeCourses();
   const cards = act.map(c => '<button class="chip" style="flex:1 1 300px" data-act="pickcourse" data-arg="'+esc(c.id)+'"><b>'+esc(c.title)+'</b><span>'+c.questions.length+' questions · '+Object.keys(c.lectures).length+' '+esc(c.unit.toLowerCase())+'s</span></button>').join('');
